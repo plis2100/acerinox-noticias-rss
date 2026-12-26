@@ -1,223 +1,271 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ax="urn:acerinox-news-rss:cache:v1" version="2.0">
   <channel>
     <title>Últimas noticias de Acerinox</title>
-    <link>rss.xml</link>
+    <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/categoria/corporativa/</link>
     <description>Nuevas noticias corporativas publicadas por Acerinox.</description>
-    <atom:link href="rss.xml" rel="self"/>
-    <docs>http://www.rssboard.org/rss-specification</docs>
-    <generator>python-feedgen</generator>
     <language>es</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:58:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:01:50 GMT</lastBuildDate>
+    <atom:link href="https://raw.githubusercontent.com/plis2100/acerinox-noticias-rss/main/rss.xml" rel="self" type="application/rss+xml" />
+    <ax:cache>
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-abonara-un-dividendo-de-030e-por-accion-en-enero/" title="Acerinox abonará un dividendo de 0,30€ por acción en enero" published="2022-12-21T17:08:00+00:00" modified="2026-12-07T10:43:35+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-abonara-un-dividendo-de-030e-por-accion-en-enero/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-alcanza-su-record-historico-en-el-resultado-del-primer-trimestre/" title="Acerinox alcanza su récord histórico en el resultado del primer trimestre" published="2022-05-11T10:21:20+00:00" modified="2026-12-17T10:57:30+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-alcanza-su-record-historico-en-el-resultado-del-primer-trimestre/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-alcanza-un-ebitda-de-102-millones-de-euros-en-el-primer-trimestre-pese-a-las-incertidumbres-geopoliticas-y-arancelarias/" title="Acerinox alcanza un EBITDA de 102 millones de euros en el primer trimestre pese a las incertidumbres geopolíticas y arancelarias" published="2025-05-08T09:57:14+00:00" modified="2026-10-26T08:36:48+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-alcanza-un-EBITDA-de-102-millones-de-euros-en-el-primer-trimestre-pese-a-las-incertidumbres-geopoliticas-y-arancelarias/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-alza-la-bandera-de-los-objetivos-de-desarrollo-sostenible-de-las-naciones-unidas/" title="Acerinox alza la bandera de los Objetivos de Desarrollo Sostenible de las Naciones Unidas" published="2023-09-28T10:58:59+00:00" modified="2026-06-22T11:06:15+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-alza-la-bandera-de-los-objetivos-de-desarrollo-sostenible-de-las-naciones-unidas/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-anuncia-el-cese-de-la-actividad-de-bahru-stainless-y-un-cambio-en-el-modelo-de-operacion-en-acerinox-europa/" title="Acerinox anuncia el cese de la actividad de Bahru Stainless y un cambio en el modelo de operación en Acerinox Europa" published="2024-05-23T10:34:07+00:00" modified="2026-12-07T10:38:08+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-anuncia-el-cese-de-la-actividad-de-Bahru-Stainless-y-un-cambio-en-el-modelo-de-operacion-en-Acerinox-Europa/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-anuncia-el-proceso-para-la-seleccion-de-auditor-verificador/" title="Acerinox anuncia el proceso para la selección de auditor-verificador" published="2025-10-14T09:12:31+00:00" modified="2026-12-03T13:28:54+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-anuncia-el-proceso-para-la-seleccion-de-auditor-verificador/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-aprueba-un-dividendo-a-cuenta-del-ejercicio-2023-por-importe-de-031-euros-por-accion/" title="Acerinox aprueba un dividendo a cuenta del ejercicio 2023 por importe de 0,31 euros por acción" published="2023-12-22T09:56:51+00:00" modified="2026-12-07T10:43:34+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-aprueba-un-dividendo-a-cuenta-del-ejercicio-2023-por-importe-de-031-euros-por-accion/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-aumenta-un-10-el-ebitda-del-segundo-trimestre-pese-a-la-ralentizacion-del-mercado-por-la-situacion-geopolitica-y-los-aranceles/" title="Acerinox aumenta un 10% el EBITDA del segundo trimestre pese a la ralentización del mercado por la situación geopolítica y los aranceles" published="2025-07-24T09:34:58+00:00" modified="2026-10-26T08:36:44+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-aumenta-un-10-el-EBITDA-del-segundo-trimestre-pese-a-la-ralentizacion-del-mercado-por-la-situacion-geopolitica-y-los-aranceles/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-cierra-el-primer-trimestre-con-un-ebitda-ajustado-de-119-millones-de-euros/" title="Acerinox cierra el primer trimestre con un EBITDA ajustado de 119 millones de euros" published="2026-05-07T22:00:45+00:00" modified="2026-11-05T10:37:04+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-cierra-el-primer-trimestre-con-un-EBITDA-ajustado-de-119-millones-de-euros/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-cierra-un-acuerdo-para-la-adquisicion-de-haynes-international/" title="Acerinox cierra un acuerdo para la adquisición de Haynes International" published="2024-02-05T09:21:39+00:00" modified="2026-12-07T10:43:32+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-cierra-un-acuerdo-para-la-adquisicion-de-Haynes-International-00001/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-cierra-un-ano-clave-para-su-estrategia/" title="Acerinox cierra un año clave para su estrategia" published="2025-02-27T10:00:30+00:00" modified="2026-10-26T08:36:53+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-cierra-un-ano-clave-para-su-estrategia/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-consigue-en-2022-los-mejores-resultados-de-su-historia-con-un-ebitda-de-1-276-millones-de-euros/" title="Acerinox consigue en 2022 los mejores resultados de su historia con un EBITDA de 1.276 millones de euros" published="2023-02-28T16:50:42+00:00" modified="2026-10-26T08:37:52+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-consigue-en-2022-los-mejores-resultados-de-su-historia-con-un-ebitda-de-1-276-millones-de-euros/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-consigue-unos-buenos-resultados-en-un-ano-de-una-fuerte-correccion/" title="Acerinox consigue unos buenos resultados en un año de una fuerte corrección" published="2024-02-29T11:59:33+00:00" modified="2026-12-07T10:38:13+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-consigue-unos-buenos-resultados-en-un-ano-de-una-fuerte-correccion/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-distinguida-por-su-fiscalidad-transparente/" title="Acerinox, distinguida por su fiscalidad transparente" published="2024-06-11T09:34:22+00:00" modified="2026-06-17T09:35:59+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-distinguida-por-su-fiscalidad-transparente/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-e-ignis-impulsan-la-descarbonizacion-y-la-competitividad-en-la-fabrica-del-campo-de-gibraltar-con-dos-proyectos-innovadores/" title="Acerinox e IGNIS impulsan la descarbonización y la competitividad en la fábrica del Campo de Gibraltar con dos proyectos innovadores" published="2026-10-19T22:00:03+00:00" modified="2026-11-05T10:31:02+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-e-IGNIS-impulsan-la-descarbonizacion-y-la-competitividad-en-la-fabrica-del-Campo-de-Gibraltar-con-dos-proyectos-innovadores/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-europa-alcanza-el-millon-de-euros-concedidos-en-becas-a-hijos-de-trabajadore/" title="Acerinox Europa alcanza el millón de euros concedidos en becas a hijos de trabajadores" published="2022-11-02T17:28:41+00:00" modified="2026-06-22T16:35:37+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-europa-alcanza-el-millon-de-euros-concedidos-en-becas-a-hijos-de-trabajadore/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-europa-entrega-los-premios-rafael-naranjo-a-los-mejores-proyectos-de-sus-empleados/" title="Acerinox Europa entrega los Premios Rafael Naranjo a los mejores proyectos de sus empleados" published="2023-12-19T10:01:42+00:00" modified="2026-06-22T10:23:06+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-europa-entrega-los-premios-rafael-naranjo-a-los-mejores-proyectos-de-sus-empleados/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-gana-77-millones-de-euros-en-el-semestre-superando-las-perdidas-de-18-millones-en-el-mismo-periodo-de-2025/" title="Acerinox gana 77 millones de euros en el semestre, superando las pérdidas de 18 millones en el mismo periodo de 2025" published="2026-07-23T22:00:51+00:00" modified="2026-11-05T10:33:49+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-gana-77-millones-de-euros-en-el-semestre-superando-las-perdidas-de-18-millones-en-el-mismo-periodo-de-2025/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-invertira-244-millones-de-dolares-en-su-fabrica-de-acero-inoxidable-de-ee-uu/" title="Acerinox invertirá 244 millones de dólares en su fábrica de acero inoxidable de EE.UU" published="2023-01-26T17:02:57+00:00" modified="2026-12-07T10:43:37+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-invertira-244-millones-de-dolares-en-su-fabrica-de-acero-inoxidable-de-ee-uu/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-invertira-67-millones-de-euros-en-su-division-de-aleaciones-de-alto-rendimiento-y-presenta-su-nuevo-plan-de-excelencia/" title="Acerinox invertirá 67 millones de euros en su división de aleaciones de alto rendimiento y presenta su nuevo Plan de Excelencia" published="2024-01-11T09:39:39+00:00" modified="2026-10-26T08:37:25+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-invertira-67-millones-de-euros-en-su-division-de-aleaciones-de-alto-rendimiento-y-presenta-su-nuevo-plan-de-excelencia/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-lanza-acerinox-direct-para-transformar-la-experiencia-del-cliente-en-europa/" title="Acerinox lanza «Acerinox Direct» para transformar la experiencia del cliente en Europa" published="2025-11-18T09:38:32+00:00" modified="2026-06-16T09:49:52+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-lanza-Acerinox-Direct-para-transformar-la-experiencia-del-cliente-en-Europa/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-logra-un-beneficio-de-25-millones-y-una-generacion-de-caja-de-152-millones-de-euros-en-el-tercer-trimestre/" title="Acerinox logra un beneficio de 25 millones y una generación de caja de 152 millones de euros en el tercer trimestre" published="2025-10-31T09:57:45+00:00" modified="2026-12-07T10:48:37+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-logra-un-beneficio-de-25-millones-y-una-generacion-de-caja-de-152-millones-de-euros-en-el-tercer-trimestre/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-medalla-de-oro-en-sostenibilidad-y-seguridad-en-los-premios-de-la-asociacion-mundial-del-acero-inoxidable/" title="Acerinox, medalla de oro en Sostenibilidad y Seguridad en los premios de la Asociación Mundial del Acero Inoxidable" published="2023-05-12T15:08:54+00:00" modified="2026-12-07T11:04:48+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-medalla-de-oro-en-sostenibilidad-y-seguridad-en-los-premios-de-la-asociacion-mundial-del-acero-inoxidable/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-mejora-su-ebitda-un-13-en-el-segundo-trimestre-del-ano/" title="Acerinox mejora su EBITDA un 13% en el segundo trimestre del año" published="2024-07-24T09:11:01+00:00" modified="2026-12-07T10:25:13+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-mejora-su-EBITDA-un-13-en-el-segundo-trimestre-del-ano/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-obtiene-70-millones-de-euros-de-beneficio-durante-el-tercer-trimestre/" title="Acerinox obtiene 70 millones de euros de beneficio durante el tercer trimestre" published="2023-11-03T11:34:34+00:00" modified="2026-10-26T08:37:33+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-obtiene-70-millones-de-euros-de-beneficio-durante-el-tercer-trimestre/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-obtiene-los-mejores-resultados-semestrales-de-su-historia-con-un-beneficio-de-609-millones-de-euros/" title="Acerinox obtiene los mejores resultados semestrales de su historia con un beneficio de 609 millones de euros" published="2022-07-28T09:31:26+00:00" modified="2026-10-26T08:38:07+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-obtiene-los-mejores-resultados-semestrales-de-su-historia-con-un-beneficio-de-609-millones-de-euros/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-premiada-en-tres-de-las-cuatro-categorias-de-la-asociacion-mundial-del-acero-inoxidable/" title="Acerinox, premiada en tres de las cuatro categorías de la Asociación Mundial del Acero Inoxidable" published="2024-05-27T09:17:22+00:00" modified="2026-12-07T10:42:21+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-premiada-en-tres-de-las-cuatro-categorias-de-la-asociacion-mundial-del-acero-inoxidable/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-presenta-un-ebitda-de-114-millones-de-euros-en-el-tercer-trimestre-de-2024/" title="Acerinox presenta un EBITDA de 114 millones de euros en el tercer trimestre de 2024" published="2024-10-16T10:06:41+00:00" modified="2026-10-26T08:36:58+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-presenta-un-EBITDA-de-114-millones-de-euros-en-el-tercer-trimestre-de-2024/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-ratifica-la-solidez-de-su-modelo-de-negocio-con-un-ebitda-ajustado-de-422-millones-de-euros/" title="Acerinox ratifica la solidez de su modelo de negocio con un EBITDA ajustado de 422 millones de euros" published="2026-02-27T23:00:05+00:00" modified="2026-11-05T10:47:56+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-ratifica-la-solidez-de-su-modelo-de-negocio-con-un-EBITDA-ajustado-de-422-millones-de-euros/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-recibe-el-mas-alto-reconocimiento-en-sostenibilidad-nivel-platino-otorgado-por-ecovadis/" title="Acerinox recibe el más alto reconocimiento en Sostenibilidad, nivel Platino, otorgado por Ecovadis" published="2022-11-15T17:17:13+00:00" modified="2026-06-22T16:28:03+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-recibe-el-mas-alto-reconocimiento-en-sostenibilidad-nivel-platino-otorgado-por-ecovadis/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-reconocido-con-el-sello-t-de-transparente-por-su-fiscalidad-responsable-y-buen-gobierno/" title="Acerinox, reconocido con el sello ‘T de Transparente’ por su fiscalidad responsable y buen gobierno" published="2023-06-15T11:21:51+00:00" modified="2026-06-22T11:25:09+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-reconocido-con-el-sello-t-de-transparente-por-su-fiscalidad-responsable-y-buen-gobierno/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-reduce-un-4-su-capital/" title="Acerinox reduce un 4% su capital" published="2023-08-23T11:07:17+00:00" modified="2026-12-07T10:38:17+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-reduce-un-4-su-capital/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-registra-en-2021-los-mejores-resultados-de-su-historia/" title="Acerinox registra en 2021 los mejores resultados de su historia" published="2022-02-27T11:36:18+00:00" modified="2026-10-26T08:38:18+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-registra-en-2021-los-mejores-resultados-de-su-historia/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-registra-una-importante-reduccion-de-deuda-y-un-crecimiento-del-ebitda-en-el-primer-trimestre-de-2024/" title="Acerinox registra una importante reducción de deuda y un crecimiento del EBITDA en el primer trimestre de 2024" published="2024-04-25T10:56:25+00:00" modified="2026-12-07T10:38:10+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-registra-una-importante-reduccion-de-deuda-y-un-crecimiento-del-EBITDA-en-el-primer-trimestre-de-2024/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-se-incorpora-como-socio-promotor-a-indesia/" title="Acerinox se incorpora como socio promotor a IndesIA" published="2023-12-19T11:26:29+00:00" modified="2026-12-07T10:38:15+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-se-incorpora-como-socio-promotor-a-indesia/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-se-situa-a-la-vanguardia-de-la-industria-global-con-la-obtencion-de-la-certificacion-iso-20400-de-compras-sostenibles/" title="Acerinox se sitúa a la vanguardia de la industria global con la obtención de la certificación ISO 20400 de Compras Sostenibles" published="2026-01-21T10:29:56+00:00" modified="2026-10-28T08:35:23+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-se-situa-a-la-vanguardia-de-la-industria-global-con-la-obtencion-de-la-certificacion-ISO-20400-de-Compras-Sostenibles/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-y-alfa-laval-impulsan-la-descarbonizacion-industrial-mediante-el-uso-de-acero-inoxidable-de-bajas-emisiones/" title="Acerinox y Alfa Laval impulsan la descarbonización industrial mediante el uso de acero inoxidable de bajas emisiones" published="2026-06-11T22:00:52+00:00" modified="2026-11-05T10:35:37+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-y-Alfa-Laval-impulsan-la-descarbonizacion-industrial-mediante-el-uso-de-acero-inoxidable-de-bajas-emisiones/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-y-jeremias-revolucionan-el-sector-con-la-primera-linea-de-chimeneas-de-bajas-emisiones-del-mundo/" title="Acerinox y Jeremias revolucionan el sector con la primera línea de chimeneas de bajas emisiones del mundo" published="2026-03-04T23:00:20+00:00" modified="2026-11-05T10:39:43+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-y-Jeremias-revolucionan-el-sector-con-la-primera-linea-de-chimeneas-de-bajas-emisiones-del-mundo-00001/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/bbva-formaliza-el-primer-deposito-vinculado-a-la-sostenibilidad-de-north-american-stainless/" title="BBVA formaliza el primer depósito vinculado a la sostenibilidad de North American Stainless" published="2022-03-10T11:22:10+00:00" modified="2026-12-07T10:43:39+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/bbva-formaliza-el-primer-deposito-vinculado-a-la-sostenibilidad-de-north-american-stainless/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/carlos-arroyo-joven-talento-de-acerinox-se-proclama-campeon-europeo-de-innovacion-en-el-acero-y-competira-en-la-final-mundial-en-australia/" title="Carlos Arroyo, joven talento de Acerinox, se proclama campeón europeo de innovación en el acero y competirá en la final mundial en Australia" published="2024-12-11T10:38:13+00:00" modified="2026-06-16T10:05:43+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/Carlos-Arroyo-joven-talento-de-Acerinox-se-proclama-campeon-europeo-de-innovacion-en-el-acero-y-competira-en-la-final-mundial-en-Australia-00001/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/carlos-ortega-arias-paz-nuevo-presidente-de-acerinox/" title="Carlos Ortega Arias-Paz, nuevo presidente de Acerinox" published="2022-06-17T09:42:11+00:00" modified="2026-10-26T08:34:12+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/carlos-ortega-arias-paz-nuevo-presidente-de-acerinox/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/ecoacx-el-acero-inoxidable-que-es-parte-de-la-solucion-para-un-futuro-mas-sostenible/" title="EcoACX® ; el acero inoxidable que es parte de la solución para un futuro más sostenible" published="2025-12-02T09:03:21+00:00" modified="2026-06-16T09:48:16+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/EcoACX-el-acero-inoxidable-que-es-parte-de-la-solucion-para-un-futuro-mas-sostenible/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/el-gobernador-de-kentucky-andy-beshear-se-reune-en-madrid-con-lideres-empresariales/" title="El Gobernador de Kentucky Andy Beshear se reúne en Madrid con líderes empresariales" published="2025-01-21T10:32:58+00:00" modified="2026-06-16T10:05:02+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/El-Gobernador-de-Kentucky-Andy-Beshear-se-reune-en-Madrid-con-lideres-empresariales/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/jorge-alcaniz-estudiante-de-la-universidad-jaime-i-ganador-del-vi-premio-acerinox/" title="Jorge Alcañiz, estudiante de la Universidad Jaime I, ganador del VI premio Acerinox" published="2022-09-14T16:40:30+00:00" modified="2026-06-22T16:47:48+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/jorge-alcaniz-estudiante-de-la-universidad-jaime-i-ganador-del-vi-premio-acerinox/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/mas-digital-moderno-innovador-descubra-el-nuevo-acerinox-com/" title="Más digital, moderno, innovador… descubra el nuevo Acerinox.com" published="2023-04-13T15:40:45+00:00" modified="2026-12-09T19:58:14+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/mas-digital-moderno-innovador-descubra-el-nuevo-acerinox-com/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/north-american-stainless-nombra-a-clive-grannum-como-su-nuevo-consejero-delegado/" title="North American Stainless nombra a Clive Grannum como su nuevo Consejero Delegado" published="2025-04-22T08:39:53+00:00" modified="2026-06-16T09:58:03+00:00" guid="https://www.acerinox.com/es/comunicacion/noticias/North-American-Stainless-nombra-a-Clive-Grannum-como-su-nuevo-Consejero-Delegado/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/rafael-miranda-deja-la-presidencia-de-acerinox-con-la-compania-en-resultados-maximos-historicos/" title="Rafael Miranda deja la Presidencia de Acerinox con la compañía en resultados máximos históricos" published="2022-05-12T09:55:34+00:00" modified="2026-06-23T09:56:40+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/rafael-miranda-deja-la-presidencia-de-acerinox-con-la-compania-en-resultados-maximos-historicos/" />
+      <ax:record link="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/una-estudiante-de-la-universidad-de-castilla-la-mancha-recibe-el-vii-premio-acerinox-de-manos-del-consejero-delegado/" title="Una estudiante de la Universidad de Castilla – La Mancha recibe el VII Premio Acerinox de manos del Consejero Delegado" published="2023-06-23T11:16:44+00:00" modified="2026-06-22T11:21:25+00:00" guid="https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/una-estudiante-de-la-universidad-de-castilla-la-mancha-recibe-el-vii-premio-acerinox-de-manos-del-consejero-delegado/" />
+    </ax:cache>
     <item>
-      <title>Acerinox registra una importante reduccion de deuda y un crecimiento del EBITDA en el primer trimestre de 2024</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-registra-una-importante-reduccion-de-deuda-y-un-crecimiento-del-EBITDA-en-el-primer-trimestre-de-2024/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-registra-una-importante-reduccion-de-deuda-y-un-crecimiento-del-EBITDA-en-el-primer-trimestre-de-2024/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-registra-una-importante-reduccion-de-deuda-y-un-crecimiento-del-EBITDA-en-el-primer-trimestre-de-2024/</guid>
-      <pubDate>Wed, 24 Jul 2024 08:49:30 +0200</pubDate>
+      <title>Acerinox e IGNIS impulsan la descarbonización y la competitividad en la fábrica del Campo de Gibraltar con dos proyectos innovadores</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-e-ignis-impulsan-la-descarbonizacion-y-la-competitividad-en-la-fabrica-del-campo-de-gibraltar-con-dos-proyectos-innovadores/</link>
+      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-e-IGNIS-impulsan-la-descarbonizacion-y-la-competitividad-en-la-fabrica-del-Campo-de-Gibraltar-con-dos-proyectos-innovadores/</guid>
+      <pubDate>Mon, 19 Oct 2026 22:00:03 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
     </item>
     <item>
-      <title>Acerinox recibe la medalla Platinum de EcoVadis por segundo ano consecutivo</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-recibe-la-medalla-Platinum-de-EcoVadis-por-segundo-ano-consecutivo/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-recibe-la-medalla-Platinum-de-EcoVadis-por-segundo-ano-consecutivo/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-recibe-la-medalla-Platinum-de-EcoVadis-por-segundo-ano-consecutivo/</guid>
-      <pubDate>Wed, 24 Jul 2024 11:03:45 +0200</pubDate>
+      <title>Acerinox gana 77 millones de euros en el semestre, superando las pérdidas de 18 millones en el mismo periodo de 2025</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-gana-77-millones-de-euros-en-el-semestre-superando-las-perdidas-de-18-millones-en-el-mismo-periodo-de-2025/</link>
+      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-gana-77-millones-de-euros-en-el-semestre-superando-las-perdidas-de-18-millones-en-el-mismo-periodo-de-2025/</guid>
+      <pubDate>Thu, 23 Jul 2026 22:00:51 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
     </item>
     <item>
-      <title>Acerinox cierra un acuerdo para la adquisicion de Haynes International</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-cierra-un-acuerdo-para-la-adquisicion-de-Haynes-International-00001/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-cierra-un-acuerdo-para-la-adquisicion-de-Haynes-International-00001/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-cierra-un-acuerdo-para-la-adquisicion-de-Haynes-International-00001/</guid>
-      <pubDate>Wed, 24 Jul 2024 11:31:21 +0200</pubDate>
-    </item>
-    <item>
-      <title>Acerinox consigue unos buenos resultados en un ano de una fuerte correccion</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-consigue-unos-buenos-resultados-en-un-ano-de-una-fuerte-correccion/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-consigue-unos-buenos-resultados-en-un-ano-de-una-fuerte-correccion/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-consigue-unos-buenos-resultados-en-un-ano-de-una-fuerte-correccion/</guid>
-      <pubDate>Wed, 24 Jul 2024 11:32:35 +0200</pubDate>
-    </item>
-    <item>
-      <title>Acerinox anuncia el cese de la actividad de Bahru Stainless y un cambio en el modelo de operacion en Acerinox Europa</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-anuncia-el-cese-de-la-actividad-de-Bahru-Stainless-y-un-cambio-en-el-modelo-de-operacion-en-Acerinox-Europa/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-anuncia-el-cese-de-la-actividad-de-Bahru-Stainless-y-un-cambio-en-el-modelo-de-operacion-en-Acerinox-Europa/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-anuncia-el-cese-de-la-actividad-de-Bahru-Stainless-y-un-cambio-en-el-modelo-de-operacion-en-Acerinox-Europa/</guid>
-      <pubDate>Thu, 10 Oct 2024 16:01:23 +0200</pubDate>
-    </item>
-    <item>
-      <title>Acerinox mejora su EBITDA un 13 en el segundo trimestre del ano</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-mejora-su-EBITDA-un-13-en-el-segundo-trimestre-del-ano/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-mejora-su-EBITDA-un-13-en-el-segundo-trimestre-del-ano/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-mejora-su-EBITDA-un-13-en-el-segundo-trimestre-del-ano/</guid>
-      <pubDate>Thu, 10 Oct 2024 16:21:31 +0200</pubDate>
-    </item>
-    <item>
-      <title>La autoridad de competencia del Reino Unido autoriza la compra de Haynes International</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/La-autoridad-de-competencia-del-Reino-Unido-autoriza-la-compra-de-Haynes-International/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/La-autoridad-de-competencia-del-Reino-Unido-autoriza-la-compra-de-Haynes-International/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/La-autoridad-de-competencia-del-Reino-Unido-autoriza-la-compra-de-Haynes-International/</guid>
-      <pubDate>Fri, 25 Oct 2024 09:55:27 +0200</pubDate>
-    </item>
-    <item>
-      <title>Acerinox acuerda la venta de la planta de Bahru Stainless</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-acuerda-la-venta-de-la-planta-de-Bahru-Stainless-00001/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-acuerda-la-venta-de-la-planta-de-Bahru-Stainless-00001/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-acuerda-la-venta-de-la-planta-de-Bahru-Stainless-00001/</guid>
-      <pubDate>Tue, 29 Oct 2024 08:55:46 +0100</pubDate>
-    </item>
-    <item>
-      <title>Acerinox recibe todas las autorizaciones para la adquisicion de Haynes International</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-recibe-todas-las-autorizaciones-para-la-adquisicion-de-Haynes-International/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-recibe-todas-las-autorizaciones-para-la-adquisicion-de-Haynes-International/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-recibe-todas-las-autorizaciones-para-la-adquisicion-de-Haynes-International/</guid>
-      <pubDate>Fri, 15 Nov 2024 14:11:46 +0100</pubDate>
-    </item>
-    <item>
-      <title>Acerinox cierra la adquisicion de Haynes International</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-cierra-la-adquisicion-de-Haynes-International/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-cierra-la-adquisicion-de-Haynes-International/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-cierra-la-adquisicion-de-Haynes-International/</guid>
-      <pubDate>Thu, 21 Nov 2024 14:28:52 +0100</pubDate>
-    </item>
-    <item>
-      <title>Carlos Arroyo joven talento de Acerinox se proclama campeon europeo de innovacion en el acero y competira en la final mundial en Australia</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Carlos-Arroyo-joven-talento-de-Acerinox-se-proclama-campeon-europeo-de-innovacion-en-el-acero-y-competira-en-la-final-mundial-en-Australia/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Carlos-Arroyo-joven-talento-de-Acerinox-se-proclama-campeon-europeo-de-innovacion-en-el-acero-y-competira-en-la-final-mundial-en-Australia/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Carlos-Arroyo-joven-talento-de-Acerinox-se-proclama-campeon-europeo-de-innovacion-en-el-acero-y-competira-en-la-final-mundial-en-Australia/</guid>
-      <pubDate>Wed, 11 Dec 2024 14:58:34 +0100</pubDate>
-    </item>
-    <item>
-      <title>Acerinox presenta un EBITDA de 114 millones de euros en el tercer trimestre de 2024</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-presenta-un-EBITDA-de-114-millones-de-euros-en-el-tercer-trimestre-de-2024/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-presenta-un-EBITDA-de-114-millones-de-euros-en-el-tercer-trimestre-de-2024/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-presenta-un-EBITDA-de-114-millones-de-euros-en-el-tercer-trimestre-de-2024/</guid>
-      <pubDate>Fri, 14 Feb 2025 12:03:02 +0100</pubDate>
-    </item>
-    <item>
-      <title>Carlos Arroyo joven talento de Acerinox se proclama campeon europeo de innovacion en el acero y competira en la final mundial en Australia</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Carlos-Arroyo-joven-talento-de-Acerinox-se-proclama-campeon-europeo-de-innovacion-en-el-acero-y-competira-en-la-final-mundial-en-Australia-00001/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Carlos-Arroyo-joven-talento-de-Acerinox-se-proclama-campeon-europeo-de-innovacion-en-el-acero-y-competira-en-la-final-mundial-en-Australia-00001/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Carlos-Arroyo-joven-talento-de-Acerinox-se-proclama-campeon-europeo-de-innovacion-en-el-acero-y-competira-en-la-final-mundial-en-Australia-00001/</guid>
-      <pubDate>Fri, 14 Feb 2025 12:03:36 +0100</pubDate>
-    </item>
-    <item>
-      <title>El Gobernador de Kentucky Andy Beshear se reune en Madrid con lideres empresariales</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/El-Gobernador-de-Kentucky-Andy-Beshear-se-reune-en-Madrid-con-lideres-empresariales/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/El-Gobernador-de-Kentucky-Andy-Beshear-se-reune-en-Madrid-con-lideres-empresariales/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/El-Gobernador-de-Kentucky-Andy-Beshear-se-reune-en-Madrid-con-lideres-empresariales/</guid>
-      <pubDate>Fri, 14 Feb 2025 12:04:02 +0100</pubDate>
-    </item>
-    <item>
-      <title>Acerinox cierra un ano clave para su estrategia</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-cierra-un-ano-clave-para-su-estrategia/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-cierra-un-ano-clave-para-su-estrategia/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-cierra-un-ano-clave-para-su-estrategia/</guid>
-      <pubDate>Tue, 22 Apr 2025 18:33:31 +0200</pubDate>
-    </item>
-    <item>
-      <title>North American Stainless nombra a Clive Grannum como su nuevo Consejero Delegado</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/North-American-Stainless-nombra-a-Clive-Grannum-como-su-nuevo-Consejero-Delegado/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/North-American-Stainless-nombra-a-Clive-Grannum-como-su-nuevo-Consejero-Delegado/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/North-American-Stainless-nombra-a-Clive-Grannum-como-su-nuevo-Consejero-Delegado/</guid>
-      <pubDate>Tue, 22 Apr 2025 18:34:19 +0200</pubDate>
-    </item>
-    <item>
-      <title>Acerinox alcanza un EBITDA de 102 millones de euros en el primer trimestre pese a las incertidumbres geopoliticas y arancelarias</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-alcanza-un-EBITDA-de-102-millones-de-euros-en-el-primer-trimestre-pese-a-las-incertidumbres-geopoliticas-y-arancelarias/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-alcanza-un-EBITDA-de-102-millones-de-euros-en-el-primer-trimestre-pese-a-las-incertidumbres-geopoliticas-y-arancelarias/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-alcanza-un-EBITDA-de-102-millones-de-euros-en-el-primer-trimestre-pese-a-las-incertidumbres-geopoliticas-y-arancelarias/</guid>
-      <pubDate>Tue, 14 Oct 2025 17:16:51 +0200</pubDate>
-    </item>
-    <item>
-      <title>Acerinox aumenta un 10 el EBITDA del segundo trimestre pese a la ralentizacion del mercado por la situacion geopolitica y los aranceles</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-aumenta-un-10-el-EBITDA-del-segundo-trimestre-pese-a-la-ralentizacion-del-mercado-por-la-situacion-geopolitica-y-los-aranceles/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-aumenta-un-10-el-EBITDA-del-segundo-trimestre-pese-a-la-ralentizacion-del-mercado-por-la-situacion-geopolitica-y-los-aranceles/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-aumenta-un-10-el-EBITDA-del-segundo-trimestre-pese-a-la-ralentizacion-del-mercado-por-la-situacion-geopolitica-y-los-aranceles/</guid>
-      <pubDate>Tue, 14 Oct 2025 17:22:39 +0200</pubDate>
-    </item>
-    <item>
-      <title>Acerinox anuncia el proceso para la seleccion de auditor verificador</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-anuncia-el-proceso-para-la-seleccion-de-auditor-verificador/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-anuncia-el-proceso-para-la-seleccion-de-auditor-verificador/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-anuncia-el-proceso-para-la-seleccion-de-auditor-verificador/</guid>
-      <pubDate>Tue, 28 Oct 2025 10:36:59 +0100</pubDate>
-    </item>
-    <item>
-      <title>Acerinox logra un beneficio de 25 millones y una generacion de caja de 152 millones de euros en el tercer trimestre</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-logra-un-beneficio-de-25-millones-y-una-generacion-de-caja-de-152-millones-de-euros-en-el-tercer-trimestre/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-logra-un-beneficio-de-25-millones-y-una-generacion-de-caja-de-152-millones-de-euros-en-el-tercer-trimestre/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-logra-un-beneficio-de-25-millones-y-una-generacion-de-caja-de-152-millones-de-euros-en-el-tercer-trimestre/</guid>
-      <pubDate>Tue, 18 Nov 2025 11:15:56 +0100</pubDate>
-    </item>
-    <item>
-      <title>Acerinox lanza Acerinox Direct para transformar la experiencia del cliente en Europa</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-lanza-Acerinox-Direct-para-transformar-la-experiencia-del-cliente-en-Europa/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-lanza-Acerinox-Direct-para-transformar-la-experiencia-del-cliente-en-Europa/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-lanza-Acerinox-Direct-para-transformar-la-experiencia-del-cliente-en-Europa/</guid>
-      <pubDate>Tue, 18 Nov 2025 11:30:40 +0100</pubDate>
-    </item>
-    <item>
-      <title>EcoACX el acero inoxidable que es parte de la solucion para un futuro mas sostenible</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/EcoACX-el-acero-inoxidable-que-es-parte-de-la-solucion-para-un-futuro-mas-sostenible/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/EcoACX-el-acero-inoxidable-que-es-parte-de-la-solucion-para-un-futuro-mas-sostenible/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/EcoACX-el-acero-inoxidable-que-es-parte-de-la-solucion-para-un-futuro-mas-sostenible/</guid>
-      <pubDate>Tue, 02 Dec 2025 16:43:10 +0100</pubDate>
-    </item>
-    <item>
-      <title>Acerinox se situa a la vanguardia de la industria global con la obtencion de la certificacion ISO 20400 de Compras Sostenibles</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-se-situa-a-la-vanguardia-de-la-industria-global-con-la-obtencion-de-la-certificacion-ISO-20400-de-Compras-Sostenibles/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-se-situa-a-la-vanguardia-de-la-industria-global-con-la-obtencion-de-la-certificacion-ISO-20400-de-Compras-Sostenibles/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-se-situa-a-la-vanguardia-de-la-industria-global-con-la-obtencion-de-la-certificacion-ISO-20400-de-Compras-Sostenibles/</guid>
-      <pubDate>Wed, 21 Jan 2026 16:06:36 +0100</pubDate>
-    </item>
-    <item>
-      <title>Acerinox ratifica la solidez de su modelo de negocio con un EBITDA ajustado de 422 millones de euros</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-ratifica-la-solidez-de-su-modelo-de-negocio-con-un-EBITDA-ajustado-de-422-millones-de-euros/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-ratifica-la-solidez-de-su-modelo-de-negocio-con-un-EBITDA-ajustado-de-422-millones-de-euros/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-ratifica-la-solidez-de-su-modelo-de-negocio-con-un-EBITDA-ajustado-de-422-millones-de-euros/</guid>
-      <pubDate>Thu, 05 Mar 2026 10:29:16 +0100</pubDate>
+      <title>Acerinox y Alfa Laval impulsan la descarbonización industrial mediante el uso de acero inoxidable de bajas emisiones</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-y-alfa-laval-impulsan-la-descarbonizacion-industrial-mediante-el-uso-de-acero-inoxidable-de-bajas-emisiones/</link>
+      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-y-Alfa-Laval-impulsan-la-descarbonizacion-industrial-mediante-el-uso-de-acero-inoxidable-de-bajas-emisiones/</guid>
+      <pubDate>Thu, 11 Jun 2026 22:00:52 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
     </item>
     <item>
       <title>Acerinox cierra el primer trimestre con un EBITDA ajustado de 119 millones de euros</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-cierra-el-primer-trimestre-con-un-EBITDA-ajustado-de-119-millones-de-euros/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-cierra-el-primer-trimestre-con-un-EBITDA-ajustado-de-119-millones-de-euros/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-cierra-el-primer-trimestre-con-un-ebitda-ajustado-de-119-millones-de-euros/</link>
       <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-cierra-el-primer-trimestre-con-un-EBITDA-ajustado-de-119-millones-de-euros/</guid>
-      <pubDate>Fri, 12 Jun 2026 09:18:46 +0200</pubDate>
+      <pubDate>Thu, 07 May 2026 22:00:45 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
     </item>
     <item>
-      <title>Acerinox y Alfa Laval impulsan la descarbonizacion industrial mediante el uso de acero inoxidable de bajas emisiones</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-y-Alfa-Laval-impulsan-la-descarbonizacion-industrial-mediante-el-uso-de-acero-inoxidable-de-bajas-emisiones/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-y-Alfa-Laval-impulsan-la-descarbonizacion-industrial-mediante-el-uso-de-acero-inoxidable-de-bajas-emisiones/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-y-Alfa-Laval-impulsan-la-descarbonizacion-industrial-mediante-el-uso-de-acero-inoxidable-de-bajas-emisiones/</guid>
-      <pubDate>Fri, 12 Jun 2026 09:32:57 +0200</pubDate>
-    </item>
-    <item>
-      <title>Acerinox y Jeremias revolucionan el sector con la primera linea de chimeneas de bajas emisiones del mundo</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-y-Jeremias-revolucionan-el-sector-con-la-primera-linea-de-chimeneas-de-bajas-emisiones-del-mundo-00001/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-y-Jeremias-revolucionan-el-sector-con-la-primera-linea-de-chimeneas-de-bajas-emisiones-del-mundo-00001/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
+      <title>Acerinox y Jeremias revolucionan el sector con la primera línea de chimeneas de bajas emisiones del mundo</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-y-jeremias-revolucionan-el-sector-con-la-primera-linea-de-chimeneas-de-bajas-emisiones-del-mundo/</link>
       <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-y-Jeremias-revolucionan-el-sector-con-la-primera-linea-de-chimeneas-de-bajas-emisiones-del-mundo-00001/</guid>
-      <pubDate>Fri, 19 Jun 2026 11:43:06 +0200</pubDate>
+      <pubDate>Wed, 04 Mar 2026 23:00:20 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
     </item>
     <item>
-      <title>Acerinox gana 77 millones de euros en el semestre superando las perdidas de 18 millones en el mismo periodo de 2025</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-gana-77-millones-de-euros-en-el-semestre-superando-las-perdidas-de-18-millones-en-el-mismo-periodo-de-2025/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-gana-77-millones-de-euros-en-el-semestre-superando-las-perdidas-de-18-millones-en-el-mismo-periodo-de-2025/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-gana-77-millones-de-euros-en-el-semestre-superando-las-perdidas-de-18-millones-en-el-mismo-periodo-de-2025/</guid>
-      <pubDate>Fri, 23 Oct 2026 10:47:08 +0200</pubDate>
+      <title>Acerinox ratifica la solidez de su modelo de negocio con un EBITDA ajustado de 422 millones de euros</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-ratifica-la-solidez-de-su-modelo-de-negocio-con-un-ebitda-ajustado-de-422-millones-de-euros/</link>
+      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-ratifica-la-solidez-de-su-modelo-de-negocio-con-un-EBITDA-ajustado-de-422-millones-de-euros/</guid>
+      <pubDate>Fri, 27 Feb 2026 23:00:05 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
     </item>
     <item>
-      <title>Acerinox e IGNIS impulsan la descarbonizacion y la competitividad en la fabrica del Campo de Gibraltar con dos proyectos innovadores</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-e-IGNIS-impulsan-la-descarbonizacion-y-la-competitividad-en-la-fabrica-del-Campo-de-Gibraltar-con-dos-proyectos-innovadores/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-e-IGNIS-impulsan-la-descarbonizacion-y-la-competitividad-en-la-fabrica-del-Campo-de-Gibraltar-con-dos-proyectos-innovadores/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-e-IGNIS-impulsan-la-descarbonizacion-y-la-competitividad-en-la-fabrica-del-Campo-de-Gibraltar-con-dos-proyectos-innovadores/</guid>
-      <pubDate>Fri, 30 Oct 2026 09:30:58 +0100</pubDate>
+      <title>Acerinox se sitúa a la vanguardia de la industria global con la obtención de la certificación ISO 20400 de Compras Sostenibles</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-se-situa-a-la-vanguardia-de-la-industria-global-con-la-obtencion-de-la-certificacion-iso-20400-de-compras-sostenibles/</link>
+      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-se-situa-a-la-vanguardia-de-la-industria-global-con-la-obtencion-de-la-certificacion-ISO-20400-de-Compras-Sostenibles/</guid>
+      <pubDate>Wed, 21 Jan 2026 10:29:56 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
     </item>
     <item>
-      <title>Acerinox dispara su beneficio neto hasta 162 millones de euros en los nueve primeros meses y mejora su EBITDA un 46</title>
-      <link>https://www.acerinox.com/es/comunicacion/noticias/Acerinox-dispara-su-beneficio-neto-hasta-162-millones-de-euros-en-los-nueve-primeros-meses-y-mejora-su-EBITDA-un-46/</link>
-      <description>&lt;p&gt;Noticia publicada en la web oficial de Acerinox.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.acerinox.com/es/comunicacion/noticias/Acerinox-dispara-su-beneficio-neto-hasta-162-millones-de-euros-en-los-nueve-primeros-meses-y-mejora-su-EBITDA-un-46/"&gt;Leer la noticia completa&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-dispara-su-beneficio-neto-hasta-162-millones-de-euros-en-los-nueve-primeros-meses-y-mejora-su-EBITDA-un-46/</guid>
-      <pubDate>Fri, 30 Oct 2026 09:35:44 +0100</pubDate>
+      <title>EcoACX® ; el acero inoxidable que es parte de la solución para un futuro más sostenible</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/ecoacx-el-acero-inoxidable-que-es-parte-de-la-solucion-para-un-futuro-mas-sostenible/</link>
+      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/EcoACX-el-acero-inoxidable-que-es-parte-de-la-solucion-para-un-futuro-mas-sostenible/</guid>
+      <pubDate>Tue, 02 Dec 2025 09:03:21 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
+    </item>
+    <item>
+      <title>Acerinox lanza «Acerinox Direct» para transformar la experiencia del cliente en Europa</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-lanza-acerinox-direct-para-transformar-la-experiencia-del-cliente-en-europa/</link>
+      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-lanza-Acerinox-Direct-para-transformar-la-experiencia-del-cliente-en-Europa/</guid>
+      <pubDate>Tue, 18 Nov 2025 09:38:32 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
+    </item>
+    <item>
+      <title>Acerinox logra un beneficio de 25 millones y una generación de caja de 152 millones de euros en el tercer trimestre</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-logra-un-beneficio-de-25-millones-y-una-generacion-de-caja-de-152-millones-de-euros-en-el-tercer-trimestre/</link>
+      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-logra-un-beneficio-de-25-millones-y-una-generacion-de-caja-de-152-millones-de-euros-en-el-tercer-trimestre/</guid>
+      <pubDate>Fri, 31 Oct 2025 09:57:45 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
+    </item>
+    <item>
+      <title>Acerinox anuncia el proceso para la selección de auditor-verificador</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-anuncia-el-proceso-para-la-seleccion-de-auditor-verificador/</link>
+      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-anuncia-el-proceso-para-la-seleccion-de-auditor-verificador/</guid>
+      <pubDate>Tue, 14 Oct 2025 09:12:31 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
+    </item>
+    <item>
+      <title>Acerinox aumenta un 10% el EBITDA del segundo trimestre pese a la ralentización del mercado por la situación geopolítica y los aranceles</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-aumenta-un-10-el-ebitda-del-segundo-trimestre-pese-a-la-ralentizacion-del-mercado-por-la-situacion-geopolitica-y-los-aranceles/</link>
+      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-aumenta-un-10-el-EBITDA-del-segundo-trimestre-pese-a-la-ralentizacion-del-mercado-por-la-situacion-geopolitica-y-los-aranceles/</guid>
+      <pubDate>Thu, 24 Jul 2025 09:34:58 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
+    </item>
+    <item>
+      <title>Acerinox alcanza un EBITDA de 102 millones de euros en el primer trimestre pese a las incertidumbres geopolíticas y arancelarias</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-alcanza-un-ebitda-de-102-millones-de-euros-en-el-primer-trimestre-pese-a-las-incertidumbres-geopoliticas-y-arancelarias/</link>
+      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-alcanza-un-EBITDA-de-102-millones-de-euros-en-el-primer-trimestre-pese-a-las-incertidumbres-geopoliticas-y-arancelarias/</guid>
+      <pubDate>Thu, 08 May 2025 09:57:14 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
+    </item>
+    <item>
+      <title>North American Stainless nombra a Clive Grannum como su nuevo Consejero Delegado</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/north-american-stainless-nombra-a-clive-grannum-como-su-nuevo-consejero-delegado/</link>
+      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/North-American-Stainless-nombra-a-Clive-Grannum-como-su-nuevo-Consejero-Delegado/</guid>
+      <pubDate>Tue, 22 Apr 2025 08:39:53 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
+    </item>
+    <item>
+      <title>Acerinox cierra un año clave para su estrategia</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-cierra-un-ano-clave-para-su-estrategia/</link>
+      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-cierra-un-ano-clave-para-su-estrategia/</guid>
+      <pubDate>Thu, 27 Feb 2025 10:00:30 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
+    </item>
+    <item>
+      <title>El Gobernador de Kentucky Andy Beshear se reúne en Madrid con líderes empresariales</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/el-gobernador-de-kentucky-andy-beshear-se-reune-en-madrid-con-lideres-empresariales/</link>
+      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/El-Gobernador-de-Kentucky-Andy-Beshear-se-reune-en-Madrid-con-lideres-empresariales/</guid>
+      <pubDate>Tue, 21 Jan 2025 10:32:58 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
+    </item>
+    <item>
+      <title>Carlos Arroyo, joven talento de Acerinox, se proclama campeón europeo de innovación en el acero y competirá en la final mundial en Australia</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/carlos-arroyo-joven-talento-de-acerinox-se-proclama-campeon-europeo-de-innovacion-en-el-acero-y-competira-en-la-final-mundial-en-australia/</link>
+      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Carlos-Arroyo-joven-talento-de-Acerinox-se-proclama-campeon-europeo-de-innovacion-en-el-acero-y-competira-en-la-final-mundial-en-Australia-00001/</guid>
+      <pubDate>Wed, 11 Dec 2024 10:38:13 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
+    </item>
+    <item>
+      <title>Acerinox presenta un EBITDA de 114 millones de euros en el tercer trimestre de 2024</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-presenta-un-ebitda-de-114-millones-de-euros-en-el-tercer-trimestre-de-2024/</link>
+      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-presenta-un-EBITDA-de-114-millones-de-euros-en-el-tercer-trimestre-de-2024/</guid>
+      <pubDate>Wed, 16 Oct 2024 10:06:41 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
+    </item>
+    <item>
+      <title>Acerinox mejora su EBITDA un 13% en el segundo trimestre del año</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-mejora-su-ebitda-un-13-en-el-segundo-trimestre-del-ano/</link>
+      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-mejora-su-EBITDA-un-13-en-el-segundo-trimestre-del-ano/</guid>
+      <pubDate>Wed, 24 Jul 2024 09:11:01 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
+    </item>
+    <item>
+      <title>Acerinox, distinguida por su fiscalidad transparente</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-distinguida-por-su-fiscalidad-transparente/</link>
+      <guid isPermaLink="true">https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-distinguida-por-su-fiscalidad-transparente/</guid>
+      <pubDate>Tue, 11 Jun 2024 09:34:22 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
+    </item>
+    <item>
+      <title>Acerinox, premiada en tres de las cuatro categorías de la Asociación Mundial del Acero Inoxidable</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-premiada-en-tres-de-las-cuatro-categorias-de-la-asociacion-mundial-del-acero-inoxidable/</link>
+      <guid isPermaLink="true">https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-premiada-en-tres-de-las-cuatro-categorias-de-la-asociacion-mundial-del-acero-inoxidable/</guid>
+      <pubDate>Mon, 27 May 2024 09:17:22 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
+    </item>
+    <item>
+      <title>Acerinox anuncia el cese de la actividad de Bahru Stainless y un cambio en el modelo de operación en Acerinox Europa</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-anuncia-el-cese-de-la-actividad-de-bahru-stainless-y-un-cambio-en-el-modelo-de-operacion-en-acerinox-europa/</link>
+      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-anuncia-el-cese-de-la-actividad-de-Bahru-Stainless-y-un-cambio-en-el-modelo-de-operacion-en-Acerinox-Europa/</guid>
+      <pubDate>Thu, 23 May 2024 10:34:07 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
+    </item>
+    <item>
+      <title>Acerinox registra una importante reducción de deuda y un crecimiento del EBITDA en el primer trimestre de 2024</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-registra-una-importante-reduccion-de-deuda-y-un-crecimiento-del-ebitda-en-el-primer-trimestre-de-2024/</link>
+      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-registra-una-importante-reduccion-de-deuda-y-un-crecimiento-del-EBITDA-en-el-primer-trimestre-de-2024/</guid>
+      <pubDate>Thu, 25 Apr 2024 10:56:25 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
+    </item>
+    <item>
+      <title>Acerinox consigue unos buenos resultados en un año de una fuerte corrección</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-consigue-unos-buenos-resultados-en-un-ano-de-una-fuerte-correccion/</link>
+      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-consigue-unos-buenos-resultados-en-un-ano-de-una-fuerte-correccion/</guid>
+      <pubDate>Thu, 29 Feb 2024 11:59:33 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
+    </item>
+    <item>
+      <title>Acerinox cierra un acuerdo para la adquisición de Haynes International</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-cierra-un-acuerdo-para-la-adquisicion-de-haynes-international/</link>
+      <guid isPermaLink="false">https://www.acerinox.com/es/comunicacion/noticias/Acerinox-cierra-un-acuerdo-para-la-adquisicion-de-Haynes-International-00001/</guid>
+      <pubDate>Mon, 05 Feb 2024 09:21:39 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
+    </item>
+    <item>
+      <title>Acerinox invertirá 67 millones de euros en su división de aleaciones de alto rendimiento y presenta su nuevo Plan de Excelencia</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-invertira-67-millones-de-euros-en-su-division-de-aleaciones-de-alto-rendimiento-y-presenta-su-nuevo-plan-de-excelencia/</link>
+      <guid isPermaLink="true">https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-invertira-67-millones-de-euros-en-su-division-de-aleaciones-de-alto-rendimiento-y-presenta-su-nuevo-plan-de-excelencia/</guid>
+      <pubDate>Thu, 11 Jan 2024 09:39:39 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
+    </item>
+    <item>
+      <title>Acerinox aprueba un dividendo a cuenta del ejercicio 2023 por importe de 0,31 euros por acción</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-aprueba-un-dividendo-a-cuenta-del-ejercicio-2023-por-importe-de-031-euros-por-accion/</link>
+      <guid isPermaLink="true">https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-aprueba-un-dividendo-a-cuenta-del-ejercicio-2023-por-importe-de-031-euros-por-accion/</guid>
+      <pubDate>Fri, 22 Dec 2023 09:56:51 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
+    </item>
+    <item>
+      <title>Acerinox se incorpora como socio promotor a IndesIA</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-se-incorpora-como-socio-promotor-a-indesia/</link>
+      <guid isPermaLink="true">https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-se-incorpora-como-socio-promotor-a-indesia/</guid>
+      <pubDate>Tue, 19 Dec 2023 11:26:29 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
+    </item>
+    <item>
+      <title>Acerinox Europa entrega los Premios Rafael Naranjo a los mejores proyectos de sus empleados</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-europa-entrega-los-premios-rafael-naranjo-a-los-mejores-proyectos-de-sus-empleados/</link>
+      <guid isPermaLink="true">https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-europa-entrega-los-premios-rafael-naranjo-a-los-mejores-proyectos-de-sus-empleados/</guid>
+      <pubDate>Tue, 19 Dec 2023 10:01:42 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
+    </item>
+    <item>
+      <title>Acerinox obtiene 70 millones de euros de beneficio durante el tercer trimestre</title>
+      <link>https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-obtiene-70-millones-de-euros-de-beneficio-durante-el-tercer-trimestre/</link>
+      <guid isPermaLink="true">https://www.acerinox.com/sala-de-prensa/noticias-y-comunicados/acerinox-obtiene-70-millones-de-euros-de-beneficio-durante-el-tercer-trimestre/</guid>
+      <pubDate>Fri, 03 Nov 2023 11:34:34 GMT</pubDate>
+      <description>Noticia publicada en la web oficial de Acerinox.</description>
     </item>
   </channel>
 </rss>
